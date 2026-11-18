@@ -12,6 +12,7 @@ fish_add_path -g /usr/local/cuda-11.3/bin
 fish_add_path -g /usr/local/MATLAB/R2022a/bin
 fish_add_path -g /usr/local/texlive/2024/bin/x86_64-linux
 fish_add_path -g /usr/local/Telegram
+fish_add_path -g ~/.local/bin
 
 # ------------------------------------------------------------
 # Common PATH variables
