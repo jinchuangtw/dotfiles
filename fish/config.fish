@@ -47,6 +47,7 @@ alias cdcat='cd ~/Development/catkin_ws'
 
 alias iec='sudo tailscale up --exit-node="iec-nas.taild6cb20.ts.net"'
 alias iecc='sudo tailscale set --exit-node='
+alias si='ssh iec-lab'
 
 # Research T7 backup
 alias tsevendry='$HOME/Research/98_tools_and_templates/backup_scripts/backup_research_to_t7.fish --dry-run'
